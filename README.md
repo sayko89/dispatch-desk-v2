@@ -80,7 +80,7 @@ Then `npm run test:all` runs everything (below). To play locally, serve the fold
 
 | Deliverable | File |
 |---|---|
-| Model requirement, metric, threshold, AE-6…8 | [`spec.md`](spec.md) §11 (threshold commit `52a2e8f`, before any training) |
+| Model requirement, metric, threshold, AE-6…8 | [`spec.md`](spec.md) §11 (threshold commit `2d88b61`, before any training) |
 | Data and dictionary | [`data/oturumlar.csv`](data/oturumlar.csv), [`data/SOZLUK.md`](data/SOZLUK.md) |
 | Training with a gate | [`train.py`](train.py) |
 | Model, config, model card | [`model/`](model/) |

@@ -61,7 +61,7 @@ Rollback triggers: the model fails to load for many players, the support card sh
 
 ## Checklist for this release
 
-- [x] Threshold committed in `spec.md` before training (commit `52a2e8f`)
+- [x] Threshold committed in `spec.md` before training (commit `2d88b61`)
 - [x] `python train.py` passes the gate and writes `model/`
 - [x] Python oracle (`tests/parite.py`): onnxruntime vs scikit-learn < 1e-4
 - [x] Browser parity (`cypress/e2e/parite.cy.js`): |Δ| < 1e-4 on 5 inputs
